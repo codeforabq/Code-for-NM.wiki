@@ -6,7 +6,7 @@
 * charge: charlie
 * description of activities: a handful of tables for civic-related orgs/individuals to showcase their products and/or idea.  
 
-###  maytime
+###  maptime
 * charge: @smallmelo
 * description of activities: 
 1. “mapping abq” 
