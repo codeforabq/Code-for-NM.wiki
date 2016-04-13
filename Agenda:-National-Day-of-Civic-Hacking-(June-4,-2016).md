@@ -8,10 +8,7 @@
 
 ###  maptime
 * charge: @smallmelo
-* description of activities: 
-1. “mapping abq” 
-2. “color abq” 
-3. targeted open street map edit session
+* description of activities: “mapping abq," “color abq," and a targeted open street map edit session
 
 ### dev
 * charge @bradweikel
