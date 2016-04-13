@@ -22,16 +22,16 @@
 * description of activities: the board will be set up with a focused topic (eg: “i’d like to see tool x in abq”) and existing data will be data mined/categorized
 
 ## possible location:
-mrcog building 809 Copper Ave NW, Albuquerque, NM 87102
-library - special collections (the center for the book)
-epicenter
-area behind rail yard 
-bar downtown
-main library
+* mrcog building 809 Copper Ave NW, Albuquerque, NM 87102
+* library - special collections (the center for the book)
+* epicenter
+* area behind rail yard 
+* bar downtown
+* main library
 
 ## possible show casers:
--abq311
--app city life?
+* abq311
+* app city life
 
 ## to do's 
 ### @bradweikel
