@@ -5,12 +5,14 @@
 ### showcase 
 * charge: charlie
 * description of activities: a handful of tables for civic-related orgs/individuals to showcase their products and/or idea.  
-### maytime
+
+###  maytime
 * charge: @smallmelo
 * description of activities: 
 1. “mapping abq” 
 2. “color abq” 
 3. targeted open street map edit session
+
 ### dev
 * charge @bradweikel
 * description of activities: focus tba.  break up working into design, content, front end, backend
