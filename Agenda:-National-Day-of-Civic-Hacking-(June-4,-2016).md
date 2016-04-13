@@ -16,6 +16,7 @@
 ### dev
 * charge @bradweikel
 * description of activities: focus tba.  break up working into design, content, front end, backend
+
 ### imagine abq 
 * charge: lizzie 
 * description of activities: the board will be set up with a focused topic (eg: “i’d like to see tool x in abq”) and existing data will be data mined/categorized
