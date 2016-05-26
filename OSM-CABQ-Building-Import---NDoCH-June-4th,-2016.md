@@ -1,0 +1,17 @@
+## Work Before the Event
+- [ ] Obtain admin permission for OSM Task Manager
+- [ ] Obtain buildings dataset from the city's GIS dept
+- [ ] See if we can obtain address dataset from the city's GIS dept to spatially associate with buildings
+- [ ] Join imports-us@openstreetmap.org and imports@openstreetmap.org listservs
+- [ ] Email imports-us@openstreetmap.org and imports@openstreetmap.org to get approval for our import.
+- [ ] Obtain admin permission for OSM Task Manager
+- [ ] Create OSM Wiki pages that show qualitative and quantitative data analysis, tagging, reconciliation plan, and user accounts process.
+- [ ] Research the best methods for [importing data](http://wiki.openstreetmap.org/wiki/Import/Guidelines) properly into OSM: JOSM, Task Manager.
+- [ ] Write a step-by-step Contributor Guide that can volunteers can follow, showing all scenarios
+- [ ] If we can obtain the address dataset, run geospatial analysis on the data to merge building footprints with address data.
+- [ ] Create multiple OSM import files using a [fork from existing code](https://github.com/civicdata/louisville-buildings) from CIVICATA’s import.
+- [ ] Contact CIVICDATA import lead to ensure our process and data is good.
+- [ ] Create a Task Manager job after getting OSM admin access.
+- [ ] Generate [a JSON file](http://www.civicdataalliance.org/gis-open-data-american-printing-house-open-street-map/) with areas of the city broken into 575 census block groups for use in Task Manager.
+- [ ] Core Code for ABQ members load some areas of the city in preparation for the event.
+- [ ] Organize, promote, and run NDoCH event with our wonderful attendees!
