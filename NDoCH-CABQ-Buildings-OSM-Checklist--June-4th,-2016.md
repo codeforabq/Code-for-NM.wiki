@@ -1,4 +1,3 @@
-## Work Before the Event
 - [X] Obtain admin permission for OSM Task Manager
 - [X] Obtain buildings dataset from the city's GIS dept
 - [ ] See if we can obtain address dataset from the city's GIS dept to spatially associate with buildings
