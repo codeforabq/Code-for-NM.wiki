@@ -1,6 +1,6 @@
 ## Work Before the Event
-- [ ] Obtain admin permission for OSM Task Manager
-- [ ] Obtain buildings dataset from the city's GIS dept
+- [X] Obtain admin permission for OSM Task Manager
+- [X] Obtain buildings dataset from the city's GIS dept
 - [ ] See if we can obtain address dataset from the city's GIS dept to spatially associate with buildings
 - [ ] Join imports-us@openstreetmap.org and imports@openstreetmap.org listservs
 - [ ] Email imports-us@openstreetmap.org and imports@openstreetmap.org to get approval for our import.
