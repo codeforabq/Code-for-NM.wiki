@@ -59,4 +59,13 @@ if yes, draw them in and give them tags for leisure = pitch, surface=grass
 
 Remember to save your edits often!  Want to learn more? Read about [school amentities](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool) in open street map
 
+## Schools Not Really Your Thing?
+There are at least 90 grocery stores in the Albuquerque area on OSM that need names, addresses, websites, and hours
+
+## GIS Master?
+Download QGIS & Albuquerque's OSM data and start analyzing. 
+* How many streets don't have names in ABQ?
+* How many childcare facilities are in ABQ?
+* How many unnamed buildings do you have in ABQ?
+
 _Credits: workflow modified from [mapzen blog post](https://mapzen.com/blog/targeted-editing-school-polygons/)_
