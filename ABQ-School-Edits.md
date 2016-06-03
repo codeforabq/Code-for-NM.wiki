@@ -59,4 +59,4 @@ if yes, draw them in and give them tags for leisure = pitch, surface=grass
 
 Remember to save your edits often!  Want to learn more? Read about [school amentities](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool) in open street map
 
-Credits: workflow modified from [mapzen blog post](https://mapzen.com/blog/targeted-editing-school-polygons/)
+_Credits: workflow modified from [mapzen blog post](https://mapzen.com/blog/targeted-editing-school-polygons/)_
