@@ -34,6 +34,8 @@ out;`
 
 ## School Editing Checklist 
 
+### Missing Attributes
+
 - [ ] Is the school POI in the center of the school grounds?
 - [ ] Does the school POI have a name?  and is this an existing school?
 if yes, move on.
@@ -43,10 +45,15 @@ not sure?  check the [APS website](http://www.aps.edu/schools/schools) or the pr
 - [ ] Does the school POI have an address tag? a contact:phone tag?  a contact:website?
 if no, add them.
 
+### Missing School Grounds Polygon
 - [ ] Does the school POI have a polygon around the school grounds?
 if yes, does the polygon have a tag of “building=school” instead of “amenity=school?”  if so, change it to have “amenity=school.” if the school POI doesn't have a polygon (amenity=school) around the school grounds, draw one
 
 - [ ] Add tags to school polygon: name, address, contact: phone, contact: website, amenity
+
+Remember to save your edits often!  Want to learn more? Read about [school amentities](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool) in open street map
+
+### Finishing Touches (for all schools)
 
 - [ ] Are their buildings missing from the map that you know exist? 
 if yes, draw them in and add the tag "building=school" along with a name if you know it
@@ -56,8 +63,6 @@ if yes, draw them in and add an tag amenity=parking
 
 - [ ] Does the school have a sports field that is missing from the map?
 if yes, draw them in and give them tags for leisure = pitch, surface=grass
-
-Remember to save your edits often!  Want to learn more? Read about [school amentities](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool) in open street map
 
 ## Schools Not Really Your Thing?
 There are at least 90 grocery stores in the Albuquerque area on OSM that need names, addresses, websites, and hours
