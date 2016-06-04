@@ -6,7 +6,7 @@
 
 1. [Sign up](https://www.openstreetmap.org/user/new?cookie_test=true) for an OSM account.  You'll have to confirm your account via email.
 2. Log into OSM with your account.
-3. Take the OSM tour.  If you still aren't comfortable with Open Street Map, ask for help or check out learnosm.org/beginner
+3. Take the OSM tour.  If you still aren't comfortable with Open Street Map, ask for help or check out [learnosm.org](http://learnosm.org/en/beginner/)
 
 ## Task 1 - Fix Existing Schools
 
