@@ -10,7 +10,7 @@
 
 ## Task 1 - Fix Existing Schools
 
-1. Using the [task manager map](http://arcg.is/1t6Kky0), click on a problem school POI to view its popup.
+1. Using the [task manager map](http://arcg.is/1t8sf2B), click on a problem school POI to view its popup.
 2. Click "edit with osm."  A new window will open and take you to the open street map editor
 3. Use the [School Editing Checklist](https://github.com/codeforabq/Code-for-ABQ/wiki/_new#school-editing-checklist) below to make the necessary edits.
 4.  Once finished, return to the task manager map, click "edit" on the lower right hand corner of the school's popup, and changed the "fixed" value to "yes."  The school point should turn green.
