@@ -51,8 +51,6 @@ if yes, does the polygon have a tag of “building=school” instead of “ameni
 
 - [ ] Add tags to school polygon: name, address, contact: phone, contact: website, amenity
 
-Remember to save your edits often!  Want to learn more? Read about [school amentities](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool) in open street map
-
 ### Finishing Touches (for all schools)
 
 - [ ] Are their buildings missing from the map that you know exist? 
@@ -63,6 +61,8 @@ if yes, draw them in and add an tag amenity=parking
 
 - [ ] Does the school have a sports field that is missing from the map?
 if yes, draw them in and give them tags for leisure = pitch, surface=grass
+
+Remember to save your edits often!  Want to learn more? Read about [school amentities](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dschool) in open street map
 
 ## Schools Not Really Your Thing?
 There are at least 90 grocery stores in the Albuquerque area on OSM that need names, addresses, websites, and hours
